@@ -1097,6 +1097,8 @@
     "CONFIRM_SWITCH_TITLE": "¿Cambiar de plan?",
     "CONFIRM_SWITCH_MESSAGE": "El cambio se aplica de inmediato. La diferencia de precio por el resto del periodo actual se cobra o abona al instante.",
     "ERROR_GENERIC": "Algo salió mal. Inténtalo de nuevo.",
+    "CHECKOUT_ALREADY_PRO": "Ya tienes una suscripción Pro, así que no hay nada más que pagar. Si tu plan aún aparece como Free, recarga la página en un momento.",
+    "CHECKOUT_PENDING": "Ya se está confirmando un pago de Pro. Espera unos minutos y recarga la página antes de volver a intentarlo.",
     "HERO_TITLE": "Tu entrenamiento, entero",
     "HERO_TITLE_PRO": "Eres Pro",
     "HERO_TEXT": "Analiza vídeos completos, conserva cada sesión de tu diario y crea highlights en 1080p con todos los efectos, sin nuestro logo.",

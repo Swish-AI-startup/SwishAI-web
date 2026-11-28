@@ -1097,6 +1097,8 @@
     "CONFIRM_SWITCH_TITLE": "Switch plan?",
     "CONFIRM_SWITCH_MESSAGE": "The change applies immediately. The price difference for the rest of the current period is charged or credited right away.",
     "ERROR_GENERIC": "Something went wrong. Please try again.",
+    "CHECKOUT_ALREADY_PRO": "You already have a Pro subscription, so there is nothing more to pay. If your plan still shows Free, refresh the page in a moment.",
+    "CHECKOUT_PENDING": "A payment for Pro is already being confirmed. Wait a few minutes, then refresh the page before trying again.",
     "HERO_TITLE": "Your whole workout, every shot",
     "HERO_TITLE_PRO": "You’re Pro",
     "HERO_TEXT": "Analyze whole videos, keep every session in your diary and make 1080p highlights with every effect, without our logo.",
