@@ -1,0 +1,1 @@
+import{Fn as Ne,In as Nn,Ir as ii,Zr as oi,_r as cE}from"./main-2UEFKZIZ.js";var i=300;var E=400;function f(){return s=>oi(()=>{let m=Date.now();return s.pipe(ii(t=>{let e=Date.now()-m,n=300+E-e;return e>300&&n>0?cE(n).pipe(Ne(()=>t)):Nn(t)}))})}export{f as t};
