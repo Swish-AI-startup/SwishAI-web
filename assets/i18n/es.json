@@ -147,7 +147,7 @@
     "PLAN_GUEST": "Sin cuenta",
     "PLAN_GUEST_SHORT": "Invitado",
     "PLAN_RECOMMENDED": "Recomendado",
-    "PRICE_FREE": "0 €",
+    "PRICE_FREE": "Gratis",
     "ROW_LENGTH": "Duración analizada por vídeo",
     "ROW_LENGTH_SHORT": "Duración",
     "VAL_1MIN": "1 min",
@@ -1122,6 +1122,10 @@
     "CURRENT": "Plan actual",
     "CANCEL": "Cancelar plan",
     "RESUME": "Reanudar plan",
+    "REFUND_QUESTION": "¿Un problema con un cargo?",
+    "REFUND_WRITE": "Escríbenos",
+    "REFUND_SUBJECT": "Reembolso SwishAI Pro",
+    "REFUND_BODY": "Correo de la cuenta: {{email}}",
     "CHECKOUT_TITLE": "Pago",
     "PREPARING_CHECKOUT": "Preparando el pago...",
     "ACTIVATING": "Activando tu plan...",
@@ -1217,7 +1221,8 @@
     "P_MARK_S": "Junto a tu nombre",
     "F_SUPPORT": "Apoya SwishAI",
     "P_SUPPORT_S": "Un proyecto independiente",
-    "F_SUPPORT_TEXT": "Somos un pequeño equipo independiente: cada Pro paga los servidores y las mejoras del modelo que cuenta tus tiros."
+    "F_SUPPORT_TEXT": "Somos un pequeño equipo independiente: cada Pro paga los servidores y las mejoras del modelo que cuenta tus tiros.",
+    "ERROR_CURRENCY": "Para tu cuenta este precio no está disponible en esa moneda: los precios y el pago pasan a la moneda con la que puedes pagar. Si el pago no se vuelve a abrir, cierra este panel e inténtalo de nuevo."
   },
   "ANALYSIS": {
     "DUPLICATE_SESSION": "Ya lo analizaste el {{date}} · Sesión {{number}}",
@@ -2138,5 +2143,10 @@
       "SAFE": "No se borra nada: SQLite reescribe el archivo sin el espacio vacío.",
       "DONE": "Archivo compactado: {{before}} antes, {{after}} ahora."
     }
+  },
+  "CURRENCY": {
+    "PRICES_IN": "Precios en {{code}}",
+    "CHANGE": "Cambiar",
+    "LIST": "Monedas"
   }
 }

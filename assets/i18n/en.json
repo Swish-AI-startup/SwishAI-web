@@ -147,7 +147,7 @@
     "PLAN_GUEST": "No account",
     "PLAN_GUEST_SHORT": "Guest",
     "PLAN_RECOMMENDED": "Recommended",
-    "PRICE_FREE": "€0",
+    "PRICE_FREE": "Free",
     "ROW_LENGTH": "Length analysed per video",
     "ROW_LENGTH_SHORT": "Length",
     "VAL_1MIN": "1 min",
@@ -1122,6 +1122,10 @@
     "CURRENT": "Current plan",
     "CANCEL": "Cancel plan",
     "RESUME": "Resume plan",
+    "REFUND_QUESTION": "A problem with a charge?",
+    "REFUND_WRITE": "Write to us",
+    "REFUND_SUBJECT": "SwishAI Pro refund",
+    "REFUND_BODY": "Account email: {{email}}",
     "CHECKOUT_TITLE": "Payment",
     "PREPARING_CHECKOUT": "Preparing payment...",
     "ACTIVATING": "Activating your plan...",
@@ -1217,7 +1221,8 @@
     "P_MARK_S": "Next to your name",
     "F_SUPPORT": "Support SwishAI",
     "P_SUPPORT_S": "An independent project",
-    "F_SUPPORT_TEXT": "We're a small independent team: every Pro pays for the servers and for improving the model that counts your shots."
+    "F_SUPPORT_TEXT": "We're a small independent team: every Pro pays for the servers and for improving the model that counts your shots.",
+    "ERROR_CURRENCY": "This price is not available in that currency for your account, so prices and checkout switch to the currency you can pay in. If checkout does not reopen, close this panel and try again."
   },
   "ANALYSIS": {
     "DUPLICATE_SESSION": "You already analysed it on {{date}} · Session {{number}}",
@@ -2138,5 +2143,10 @@
       "SAFE": "Nothing is deleted: SQLite rewrites the file without the empty space.",
       "DONE": "File compacted: {{before}} before, {{after}} now."
     }
+  },
+  "CURRENCY": {
+    "PRICES_IN": "Prices in {{code}}",
+    "CHANGE": "Change",
+    "LIST": "Currencies"
   }
 }
