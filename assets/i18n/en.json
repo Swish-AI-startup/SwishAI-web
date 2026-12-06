@@ -1138,6 +1138,7 @@
     "ERROR_GENERIC": "Something went wrong. Please try again.",
     "CHECKOUT_ALREADY_PRO": "You already have a Pro subscription, so there is nothing more to pay. If your plan still shows Free, refresh the page in a moment.",
     "CHECKOUT_PENDING": "A payment for Pro is already being confirmed. Wait a few minutes, then refresh the page before trying again.",
+    "CHECKOUT_UNAVAILABLE": "Payments are not open right now, so Pro cannot be bought yet. Nothing has been charged. Try again later.",
     "HERO_TITLE": "Your whole workout, every shot",
     "HERO_TITLE_PRO": "You’re Pro",
     "HERO_TEXT": "Analyze whole videos, keep every session in your diary and make 1080p highlights with every effect, without our logo.",
@@ -2145,8 +2146,6 @@
     }
   },
   "CURRENCY": {
-    "PRICES_IN": "Prices in {{code}}",
-    "CHANGE": "Change",
-    "LIST": "Currencies"
+    "PRICES_IN": "Prices in {{code}}"
   }
 }
