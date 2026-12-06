@@ -146,7 +146,7 @@ export class WasmEngine {
 if (Symbol.dispose) WasmEngine.prototype[Symbol.dispose] = WasmEngine.prototype.free;
 
 /**
- * RGBA-to-tensor preprocessing and YOLO decode + NMS, kept out of TypeScript.
+ * RGBA-to-tensor preprocessing and detection decode + NMS, kept out of TypeScript.
  *
  * # Why the pointer API
  *
@@ -199,13 +199,12 @@ export class WasmGlue {
     }
     /**
      * Decodes the raw `[1, num_classes + 4, num_anchors]` head in the internal
-     * output buffer and runs greedy NMS, per class like the reference's
-     * `cv2.dnn.NMSBoxes` loop: a ball and a ball-in-basket box over the same
-     * pixels are both kept, and the engine decides between them.
+     * output buffer and runs greedy NMS per class: a ball and a ball-in-basket
+     * box over the same pixels are both kept, and the engine decides between
+     * them.
      *
      * `letterbox` is `[scale, pad_x, pad_y, frame_w, frame_h]`: boxes come out
-     * in original-frame pixels, clipped to the frame the way the reference
-     * clips them before its NMS.
+     * in original-frame pixels, clipped to the frame before NMS.
      *
      * Returns a flat `[x1, y1, x2, y2, class_idx, score]` buffer, stride 6 —
      * the exact layout `WasmEngine::update` consumes.

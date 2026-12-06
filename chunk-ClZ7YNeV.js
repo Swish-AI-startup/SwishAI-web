@@ -1,1 +1,0 @@
-import{t as $e}from"./chunk-DUQXbujq.js";import"./chunk-3sg8fiBi.js";import"./chunk-DCz5doqv.js";import"./main-QIYTJB7C.js";export{$e as LegalComponent};
